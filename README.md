@@ -32,6 +32,7 @@ examples/AGENTS.md:4: warning R001 vague wording 'try to': say what to do and ho
 examples/AGENTS.md:5: error R004 may contradict line 3 (one says do, the other says don't, about: commit, run, suite, test)
 examples/AGENTS.md:6: warning R005 referenced file 'docs/STYLE.md' does not exist next to this file
 examples/AGENTS.md:7: warning R003 duplicate of the rule on line 3
+examples/AGENTS.md:7: error R004 may contradict line 5 (one says do, the other says don't, about: commit, run, suite, test)
 1 file(s), 2 error(s), 3 warning(s)
 ```
 
